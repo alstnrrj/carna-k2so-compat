@@ -1,0 +1,16 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.3
+Date: 2026-11-15
+  Changes:
+    - Display in Space Age mode.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 2026-11-11
+  Changes:
+    - Adjusted the angle of the Mechanosynthesis tech card icon to match the card.
+    - Added Space Age as a dependency.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-11
+  Features:
+    - Initial release.

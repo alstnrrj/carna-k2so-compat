@@ -1,0 +1,17 @@
+{
+  "name": "carna-k2so-compat",
+  "version": "1.0.3",
+  "title": "Carna K2SO Compat",
+  "author": "alstnrrj12",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "space-age",
+    "carna",
+    "Krastorio2-spaced-out",
+    "? xy-k2so-enhancements-nulls-fork",
+    "? science-tab"
+  ],
+  "space_travel_required": true,
+  "description": "Improves compatibility between Carna and Krastorio 2 Spaced Out."
+}
